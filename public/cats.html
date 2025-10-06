@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famous Internet Cats</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="page-header">
+        <div class="header-top">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="" width="100" height="100">
+            </a>
+            <h1>Famous Internet Cats</h1>
+        </div>
+        
+        <nav class="main-nav">
+            <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span class="menu-icon"></span>
+            </button>
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cats.html" class="current">Famous Cats</a></li>
+                <li><a href="https://www.google.com/search?q=cats+event&rlz=1C5CHFA_enUS1127US1129&oq=cats+event&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORiABDIICAEQABgWGB4yCAgCEAAYFhgeMggIAxAAGBYYHjIICAQQABgWGB4yCAgFEAAYFhgeMggIBhAAGBYYHjIICAcQABgWGB4yCAgIEAAYFhgeMggICRAAGBYYHtIBCDM1NTRqMGo3qAIIsAIB&sourceid=chrome&ie=UTF-8" target="_blank">Cat Events</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="main-content">
+        <div class="cat-grid">
+            <article class="cat-card">
+                <h2>Jorts</h2>
+                <img src="images/jorts.jpg" alt="lose-up of a Siamese cat with characteristic dark facial features and bright blue eyes, cream-colored fur, resting on green fabric" width="200" height="200">
+                <p>Dolor nulla repellendus quisquam optio in. In optio distinctio doloremque</p>
+                <p>Ipsum lorem sit <button class="subscribe-link" type="button">Subscribe</button> voluptate inventore.</p>
+            </article>
+
+            <article class="cat-card">
+                <h2>Jean</h2>
+                <img src="images/jean.jpg" alt="A small ginger kitten being held up by a hand, with a bathroom mirror and tiled wall in the background, kitten looking curious" width="200" height="200">
+                <p>Dolor nulla repellendus quisquam optio in. In optio distinctio doloremque</p>
+                <p>Ipsum lorem sit <button class="subscribe-link" type="button">Subscribe</button> voluptate inventore.</p>
+            </article>
+
+            <article class="cat-card">
+                <h2>Maru</h2>
+                <img src="images/maru.jpg" alt="A small tabby kitten sitting attentively on a brown couch, looking upward with wide eyes and a white chest" width="200" height="200">
+                <p>Dolor nulla repellendus quisquam optio in. In optio distinctio doloremque</p>
+                <p>Ipsum lorem sit <button class="subscribe-link" type="button">Subscribe</button> voluptate inventore.</p>
+            </article>
+
+            <article class="cat-card">
+                <h2>Nyancat</h2>
+                <img src="images/nyancat.jpg" alt="A cream-colored long-haired cat sitting proudly on a desk or table, backlit by a sunny window, with bright blue eyes" width="200" height="200">
+                <p>Dolor nulla repellendus quisquam optio in. In optio distinctio doloremque</p>
+                <p>Ipsum lorem sit <button class="subscribe-link" type="button">Subscribe</button> voluptate inventore.</p>
+            </article>
+
+            <article class="cat-card">
+                <h2>Grumpy Cat</h2>
+                <img src="images/grumpy.jpg" alt="A white and grey ragdoll cat lounging on a cream-colored couch, with fluffy fur and dark facial markings" width="200" height="200">
+                <p>Dolor nulla repellendus quisquam optio in. In optio distinctio doloremque</p>
+                <p>Ipsum lorem sit <button class="subscribe-link" type="button">Subscribe</button> voluptate inventore.</p>
+            </article>
+
+            <article class="cat-card">
+                <h2>Lil Bub</h2>
+                <img src="images/lilbub.jpg" alt="A Maine Coon cat wearing a Christmas-themed decorative collar" width="200" height="200">
+                <p>Dolor nulla repellendus quisquam optio in. In optio distinctio doloremque</p>
+                <p>Ipsum lorem sit <button class="subscribe-link" type="button">Subscribe</button> voluptate inventore.</p>
+            </article>
+        </div>
+
+        <dialog id="subscribe-modal" class="modal">
+            <form method="POST" action="/subscribe" id="subscribe-form" class="subscribe-form" novalidate>
+                <h2>Subscribe to the Latest Mews!</h2>
+                
+                <div class="form-group">
+                    <label for="email">Email: <span class="required">*required</span></label>
+                    <input type="text" id="email" name="email">
+                    <div class="error-message" id="email-error"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm-email">Confirm Email: <span class="required">*required</span></label>
+                    <input type="text" id="confirm-email" name="confirm-email">
+                    <div class="error-message" id="confirm-error"></div>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="submit-button">Subscribe</button>
+                    <button type="button" class="cancel-button">Cancel</button>
+                </div>
+            </form>
+        </dialog>
+    </main>
+
+    <footer class="page-footer">
+        <nav class="footer-nav">
+            <ul>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="work.html">Work for Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="social.html">Social Media</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

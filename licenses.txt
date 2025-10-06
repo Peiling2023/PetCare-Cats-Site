@@ -1,0 +1,33 @@
+# Image Licenses and Ownership Information
+
+## Personal Images
+- nyancat.jpg
+Owner: Peiling Zuo
+
+- grumpy.jpg
+Owner: Peiling Zuo
+
+## Unsplash Images
+License URL: https://unsplash.com/license
+
+Image Sources:
+- logo.jpg
+Source: https://unsplash.com/photos/close-up-photo-of-gray-tabby-cat-TuU5tODcrzU
+
+- jean.jpg
+Source: https://unsplash.com/photos/a-person-holding-a-small-kitten-in-their-hand-QjCZF-NxuKw
+
+- jorts.jpg
+Source: https://unsplash.com/photos/short-fur-white-and-black-cat-on-green-textile-sDpmnfv-KRk
+
+- lilbub.jpg
+Source: https://unsplash.com/photos/white-and-brown-long-fur-cat-with-green-and-red-rose-on-head-hxEAE88Onv0
+
+- cats-group.jpg
+Source: https://unsplash.com/photos/four-assorted-color-tabby-kittens-on-brown-basket-YCPkW_r_6uA
+
+- maru.jpg
+Source: https://unsplash.com/photos/a-cat-sitting-on-a-couch-WumDMDc8jzg
+
+- cat-floor.jpg
+Source: https://unsplash.com/photos/three-brown-tabby-kitten-lying-on-board-uePn9YCTCY0
